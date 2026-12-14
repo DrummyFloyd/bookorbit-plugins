@@ -1,0 +1,15 @@
+{
+  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
+  "packages": {
+    "zlibrary": {
+      "release-type": "simple",
+      "package-name": "zlibrary",
+      "extra-files": ["index.mjs"]
+    },
+    "annas-archive": {
+      "release-type": "simple",
+      "package-name": "annas-archive",
+      "extra-files": ["index.mjs"]
+    }
+  }
+}
