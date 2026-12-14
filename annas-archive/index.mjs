@@ -1,5 +1,5 @@
 // Anna's Archive: BookOrbit indexer plugin handing BookOrbit a direct file URL (member key needed to download).
-const VERSION = "1.0.0"; // x-release-please-version
+const VERSION = "1.1.0"; // x-release-please-version
 
 const DEFAULT_URL = "https://annas-archive.pk";
 const DEFAULT_MIRRORS = "https://annas-archive.gl,https://annas-archive.gd";
