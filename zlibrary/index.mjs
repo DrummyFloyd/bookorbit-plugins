@@ -1,5 +1,5 @@
 // Z-Library: BookOrbit indexer plugin handing BookOrbit a direct file URL.
-const VERSION = "1.0.0"; // x-release-please-version
+const VERSION = "1.1.0"; // x-release-please-version
 
 // Credential (encrypted by BookOrbit): "<email>:<password>" (the plugin logs in) or "<remix_userid>:<remix_userkey>" (browser cookies).
 function parseCredential(raw) {
