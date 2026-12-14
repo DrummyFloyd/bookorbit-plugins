@@ -1,0 +1,10 @@
+[tools]
+node = "24"
+
+[tasks.test]
+description = "Run every plugin's tests"
+run = '''node --test "*/index.test.mjs"'''
+
+[tasks.publish]
+description = "Build and sign the update feed into dist/ (needs ED25519_PRIVATE_KEY)"
+run = "node scripts/publish.mjs dist"
