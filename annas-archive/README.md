@@ -20,4 +20,4 @@ Settings > Server > Requests > Sources > install plugin, upload `index.mjs`, the
 - Downloads use `GET /dyn/api/fast_download.json?md5=...&key=...`, whose response shape I have not checked live. Use the source's *Test* button, then try a real download.
 
 ## Develop
-`node --test annas-archive/`
+`node --test annas-archive/index.test.mjs`

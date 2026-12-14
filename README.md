@@ -7,4 +7,4 @@ Request-source plugins for [BookOrbit](https://github.com/bookorbit/bookorbit). 
 | Z-Library | `zlibrary` | [`zlibrary/`](zlibrary/) |
 | Anna's Archive | `annas-archive` | [`annas-archive/`](annas-archive/) |
 
-Tests: `node --test zlibrary/ annas-archive/`
+Tests: `node --test "*/index.test.mjs"`

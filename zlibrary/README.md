@@ -22,4 +22,4 @@ Settings > Server > Requests > Sources > install plugin, upload `index.mjs`, the
 Endpoints come from public knowledge, not from calls made while writing: `POST /eapi/user/login`, `POST /eapi/book/search`, `GET /eapi/book/{id}/{hash}/file`, `GET /eapi/user/profile`. Use the source's *Test* button first.
 
 ## Develop
-`node --test zlibrary/`
+`node --test zlibrary/index.test.mjs`
